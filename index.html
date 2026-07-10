@@ -1,0 +1,1167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Luxurious Bridal Mehndi and Premium Nail Art Studio & Training Academy by Vrunda Lohar. Expert bridal mehndi, nail extensions, and professional certification courses.">
+    <meta name="keywords" content="mehndi artist near me, nail art academy, bridal mehndi, nail extensions, nail art course, professional mehndi artist, Vrunda Lohar, mehndi training, nail certification">
+    <meta name="author" content="Vrunda Lohar">
+    <title>Vrunda Lohar Studio & Academy | Premium Mehndi & Nail Art</title>
+    <!-- Google Fonts: Playfair Display & Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Pinyon+Script&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css?v=2.0.4">
+    <!-- Firebase Compatibility SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-storage-compat.js"></script>
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="#home" class="logo">
+                <span class="logo-title">Vrunda Lohar</span>
+                <span class="logo-subtitle">STUDIO & ACADEMY</span>
+            </a>
+            <button class="nav-toggle" aria-label="toggle navigation" id="navToggle">
+                <span class="hamburger"></span>
+            </button>
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#academy" class="nav-link">Academy</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                    <li><a href="#portal" class="nav-link portal-btn"><i class="fa-solid fa-user-lock"></i> Portal</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="#booking" class="btn btn-gold btn-header">Book Now</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main>
+        
+        <!-- HOME PAGE -->
+        <section id="home" class="view-section active">
+            <div class="hero-section">
+                <div class="hero-content">
+                    <span class="hero-subtitle">Premium Mehndi & Nail Artistry</span>
+                    <h1 class="hero-title">Where Art Meets Elegance</h1>
+                    <p class="hero-description">Immerse yourself in luxurious bridal mehndi and avant-garde nail design. Learn from industry-leading instructors and elevate your professional skills.</p>
+                    <div class="hero-btns">
+                        <a href="#booking" class="btn btn-gold">Book Appointment</a>
+                        <a href="#academy" class="btn btn-outline">Join Academy</a>
+                    </div>
+                </div>
+                <div class="hero-badge">
+                    <span class="badge-text"><i class="fa-solid fa-award"></i> Rated #1 Studio</span>
+                </div>
+            </div>
+
+            <!-- Welcome Intro -->
+            <div class="container section-padding">
+                <div class="grid grid-2col items-center">
+                    <div class="welcome-image-wrapper">
+                        <img src="assets/vrunda_portrait.png" alt="Vrunda Lohar Founder" class="welcome-img">
+                        <div class="welcome-experience">
+                            <span class="exp-years">12+</span>
+                            <span class="exp-text">Years of Excellence</span>
+                        </div>
+                    </div>
+                    <div class="welcome-text">
+                        <span class="section-subtitle">Welcome to Elegance</span>
+                        <h2 class="section-title text-gold-gradient">Crafting Masterpieces, One Canvas at a Time</h2>
+                        <div class="deco-divider" style="justify-content: flex-start; margin-bottom: 25px;"><span class="deco-line"></span><span class="deco-diamond">◆</span><span class="deco-line"></span></div>
+                        <p class="lead-text">Founded by celebrity mehndi specialist and nail art master Vrunda Lohar, our studio is a sanctuary where traditional mehndi art blends seamlessly with modern fashion aesthetics.</p>
+                        <p>We pride ourselves on offering bespoke bridal experiences that reflect your personality, alongside a training academy that equips aspiring artists with certified skills to launch successful careers worldwide.</p>
+                        <div class="feature-bullets">
+                            <div class="bullet-item">
+                                <span class="bullet-icon"><i class="fa-solid fa-gem"></i></span>
+                                <div>
+                                    <h3>Premium Materials</h3>
+                                    <p>100% organic, hand-filtered mehndi paste and high-grade safe gel systems.</p>
+                                </div>
+                            </div>
+                            <div class="bullet-item">
+                                <span class="bullet-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+                                <div>
+                                    <h3>Elite Academy</h3>
+                                    <p>Comprehensive curriculum, individual mentorship, and global certification.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="#about" class="btn btn-gold-link">Read Our Story <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Services Quick View -->
+            <div class="bg-burgundy text-cream section-padding">
+                <div class="container text-center">
+                    <span class="section-subtitle text-gold">Our Masterpieces</span>
+                    <h2 class="section-title text-cream text-gold-gradient">Exquisite Services We Offer</h2>
+                    <div class="deco-divider"><span class="deco-line"></span><span class="deco-diamond">◆</span><span class="deco-line"></span></div>
+                    <p class="section-desc">Indulge in a curated menu of design styles tailored to make your celebrations and everyday beauty feel extraordinary.</p>
+                    
+                    <div class="grid grid-3col m-top-40" id="masterpieces-grid">
+                        <div class="luxury-card">
+                            <div class="card-img-wrapper">
+                                <img src="assets/mehndi_bridal.jpg" alt="Bridal Mehndi">
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title text-gold">Bridal Mehndi</h3>
+                                <p>Deep maroon natural stains with highly intricate patterns documenting custom love stories.</p>
+                                <a href="#services" class="card-link">Explore Styles <i class="fa-solid fa-chevron-right"></i></a>
+                            </div>
+                        </div>
+                        <div class="luxury-card">
+                            <div class="card-img-wrapper">
+                                <img src="assets/nail_art_master_3.png" alt="Nail Art Extensions">
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title text-gold">Nail Extensions</h3>
+                                <p>Perfect extensions featuring custom gel overlays, chrome finishes, and gold-leaf details.</p>
+                                <a href="#services" class="card-link">View Pricing <i class="fa-solid fa-chevron-right"></i></a>
+                            </div>
+                        </div>
+                        <div class="luxury-card">
+                            <div class="card-img-wrapper">
+                                <img src="assets/professional_courses_student_work.png" alt="Academy Training">
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title text-gold">Professional Courses</h3>
+                                <p>Comprehensive training programs designed to transition beginner enthusiasts into master artists.</p>
+                                <a href="#academy" class="card-link">View Courses <i class="fa-solid fa-chevron-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Signature Nail Masterpieces -->
+                    <div class="m-top-60">
+                        <span class="section-subtitle text-gold">Signature Nail Couture</span>
+                        <h3 class="section-title text-cream" style="font-size: 1.8rem; margin-bottom: 30px;">Featured Nail Masterpieces</h3>
+                        <div class="grid grid-4col">
+                            <div class="luxury-card" style="background: rgba(28, 18, 20, 0.45); border: 1px solid rgba(197, 160, 89, 0.25);">
+                                <div class="card-img-wrapper" style="height: 280px;">
+                                    <img src="assets/nail_art_master_1.png" alt="Royal Gold & Blossom Overlay" style="object-fit: cover;">
+                                </div>
+                                <div class="card-body" style="padding: 15px; text-align: center;">
+                                    <h4 class="text-gold" style="font-size: 1rem; font-family: var(--font-body); font-weight: 600;">Royal Gold & Blossom</h4>
+                                </div>
+                            </div>
+                            <div class="luxury-card" style="background: rgba(28, 18, 20, 0.45); border: 1px solid rgba(197, 160, 89, 0.25);">
+                                <div class="card-img-wrapper" style="height: 280px;">
+                                    <img src="assets/nail_art_master_2.png" alt="Crimson Gold French Tips" style="object-fit: cover;">
+                                </div>
+                                <div class="card-body" style="padding: 15px; text-align: center;">
+                                    <h4 class="text-gold" style="font-size: 1rem; font-family: var(--font-body); font-weight: 600;">Crimson Gold Tips</h4>
+                                </div>
+                            </div>
+                            <div class="luxury-card" style="background: rgba(28, 18, 20, 0.45); border: 1px solid rgba(197, 160, 89, 0.25);">
+                                <div class="card-img-wrapper" style="height: 280px;">
+                                    <img src="assets/nail_art_master_3.png" alt="Luxury 3D Floral Extensions" style="object-fit: cover;">
+                                </div>
+                                <div class="card-body" style="padding: 15px; text-align: center;">
+                                    <h4 class="text-gold" style="font-size: 1rem; font-family: var(--font-body); font-weight: 600;">Luxury 3D Floral</h4>
+                                </div>
+                            </div>
+                            <div class="luxury-card" style="background: rgba(28, 18, 20, 0.45); border: 1px solid rgba(197, 160, 89, 0.25);">
+                                <div class="card-img-wrapper" style="height: 280px;">
+                                    <img src="assets/nail_art_master_4.png" alt="Summer Gold Ombre" style="object-fit: cover;">
+                                </div>
+                                <div class="card-body" style="padding: 15px; text-align: center;">
+                                    <h4 class="text-gold" style="font-size: 1rem; font-family: var(--font-body); font-weight: 600;">Summer Gold Ombre</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT PAGE -->
+        <section id="about" class="view-section">
+            <div class="page-header">
+                <h1>About Vrunda Lohar</h1>
+                <p>Learn about our philosophy, founder's journey, and dedication to excellence.</p>
+            </div>
+            
+            <div class="container section-padding">
+                <div class="grid grid-2col items-start gap-50">
+                    <div>
+                        <span class="section-subtitle">The Visionary</span>
+                        <h2 class="section-title">Vrunda Lohar</h2>
+                        <p class="founder-subtitle">Master Artist & Founder of VL Studio & Academy</p>
+                        <hr class="separator-gold">
+                        <p>Vrunda Lohar is a name synonymous with prestige, elegance, and precision in the world of Mehndi and Nail Artistry. Starting her journey over 12 years ago as a freelance artist, Vrunda's profound vision and unique aesthetic style set her apart in a highly competitive market.</p>
+                        <p>Her designs are characterized by fluid geometry, clean spacing, and rich traditional motifs modified for the modern, elegant woman. She has decorated hands for countless brides, celebrities, and VIP events across the country.</p>
+                        <blockquote>
+                            "Art is not just what we create; it is the confidence we install in our clients and the careers we build for our students."
+                        </blockquote>
+                        <p>In 2017, she established the Studio & Academy with a dual purpose: to provide unparalleled styling services and to systematically codify the teachings of mehndi and nail extensions for future generations. Today, the academy stands as a recognized beacon of vocational training in India.</p>
+                    </div>
+                    <div class="founder-card text-center">
+                        <img src="assets/vrunda_portrait.png" alt="Vrunda Lohar portrait" class="founder-portrait-full">
+                        <div class="founder-details bg-burgundy text-cream">
+                            <h3>Vrunda Lohar</h3>
+                            <p>Global Mehndi Ambassador & Certified Gel Specialist</p>
+                            <div class="social-links-founder">
+                                <a href="https://www.instagram.com/mk_nails_house_studio" target="_blank"><i class="fa-brands fa-instagram"></i> @mk_nails_house_studio</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </section>
+
+
+        <!-- STUDIO SERVICES PAGE -->
+        <section id="services" class="view-section">
+            <div class="page-header">
+                <h1>Studio Services</h1>
+                <p>Browse our bespoke mehndi and nail art collections with transparent luxury pricing packages.</p>
+            </div>
+            
+            <div class="container section-padding">
+                <!-- Services Menu Tabs -->
+                <div class="services-intro text-center">
+                    <span class="section-subtitle">Luxury Treatment</span>
+                    <h2 class="section-title">Mehndi & Nail Art Menu</h2>
+                    <p class="section-desc">Choose from our popular signature packages or configure your dream session using our custom estimator below.</p>
+                </div>
+
+                <div class="services-tabs-container m-top-40">
+                    <div class="tabs-header">
+                        <button class="tab-btn active" data-tab="mehndi-services">Mehndi Artistry</button>
+                        <button class="tab-btn" data-tab="nail-services">Nail Couture</button>
+                    </div>
+
+                    <div class="tab-content active" id="mehndi-services">
+                        <div class="grid grid-2col gap-30">
+                            <!-- Service Item -->
+                            <div class="service-menu-item">
+                                <div class="item-title-price">
+                                    <h3>Signature Bridal Mehndi</h3>
+                                </div>
+                                <p class="item-details">Elbow-length custom designs for hands and mid-calf for feet. Organic premium mehndi paste.</p>
+                            </div>
+                            <!-- Service Item -->
+                            <div class="service-menu-item">
+                                <div class="item-title-price">
+                                    <h3>Royal Arabic Mehndi</h3>
+                                </div>
+                                <p class="item-details">Exquisite flowing lines, bold outlines, and shady fillings on front and back of hands. Perfect for modern brides and family members.</p>
+                            </div>
+                            <!-- Service Item -->
+                            <div class="service-menu-item">
+                                <div class="item-title-price">
+                                    <h3>Festive / Party Mehndi</h3>
+                                </div>
+                                <p class="item-details">Beautiful, quick-application designs featuring mandala layouts or sleek back-hand checks for bridesmaids and festivals.</p>
+                            </div>
+                            <!-- Service Item -->
+                            <div class="service-menu-item">
+                                <div class="item-title-price">
+                                    <h3>Custom Storyline Mehndi</h3>
+                                </div>
+                                <p class="item-details">Full personalized bridal coverage incorporating details of how you met, proposal scenarios, names, and customized portraits of the couple.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="nail-services">
+                        <div class="grid grid-2col gap-30">
+                            <!-- Service Item -->
+                            <div class="service-menu-item">
+                                <div class="item-title-price">
+                                    <h3>Luxury Acrylic Extensions</h3>
+                                </div>
+                                <p class="item-details">Full set of high-durability acrylic extensions with custom shaping (almond, stiletto, coffin) and standard premium nude overlay.</p>
+                            </div>
+                            <!-- Service Item -->
+                            <div class="service-menu-item">
+                                <div class="item-title-price">
+                                    <h3>Gel Overlay & Nail Strengthening</h3>
+                                </div>
+                                <p class="item-details">Reinforcement gel application on natural nails. Protects, shines, and provides long-lasting base coat. Perfect for natural nail growth.</p>
+                            </div>
+                            <!-- Service Item -->
+                            <div class="service-menu-item">
+                                <div class="item-title-price">
+                                    <h3>Bridal Chrome & Gold Couture</h3>
+                                </div>
+                                <p class="item-details">Premium extensions complete with mirror chrome finish, encapsulated 24K gold foil, rhinestone clusters, and hand-painted 3D art.</p>
+                            </div>
+                            <!-- Service Item -->
+                            <div class="service-menu-item">
+                                <div class="item-title-price">
+                                    <h3>French Gel Manicure</h3>
+                                </div>
+                                <p class="item-details">Classic clean white-tip French design using long-lasting gel polish, complete with hydrating cuticle treatment.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </section>
+
+
+        <!-- ACADEMY / COURSES PAGE -->
+        <section id="academy" class="view-section">
+            <div class="page-header">
+                <h1>Academy & Professional Courses</h1>
+                <p>Launch your creative career with our certified mehndi and nail art programs.</p>
+            </div>
+            
+            <div class="container section-padding">
+                <div class="academy-features grid grid-4col text-center">
+                    <div class="feature-box">
+                        <span class="feature-box-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+                        <h3>Professional Certificate</h3>
+                        <p>Globally recognized styling diploma upon course completion.</p>
+                    </div>
+                    <div class="feature-box">
+                        <span class="feature-box-icon"><i class="fa-solid fa-briefcase"></i></span>
+                        <h3>100% Practical</h3>
+                        <p>Work on live models and professional materials provided in house.</p>
+                    </div>
+                    <div class="feature-box">
+                        <span class="feature-box-icon"><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                        <h3>Easy Installments</h3>
+                        <p>Flexible fee structure with interest-free monthly installment choices.</p>
+                    </div>
+                    <div class="feature-box">
+                        <span class="feature-box-icon"><i class="fa-solid fa-handshake-angle"></i></span>
+                        <h3>Placement Help</h3>
+                        <p>Lifetime access to job portals and client referrals in our network.</p>
+                    </div>
+                </div>
+
+                <h2 class="section-title text-center text-gold-gradient m-top-60">Our Certification Programs</h2>
+                <div class="deco-divider"><span class="deco-line"></span><span class="deco-diamond">◆</span><span class="deco-line"></span></div>
+                <p class="section-desc text-center">Select a program to learn details, batch schedules, and enroll.</p>
+
+                <div class="grid grid-3col m-top-40 gap-30">
+                    <!-- Academy Course 1 -->
+                    <div class="course-card">
+                        <div class="course-badge">Basic Track</div>
+                        <div class="course-info">
+                            <span class="course-cat text-gold">Mehndi Artistry</span>
+                            <h3>Only Basic Mehndi Course</h3>
+                            <div class="price-tag text-gold-gradient" style="font-size: 2rem; font-weight: 700; margin: 15px 0;">₹3,000/-</div>
+                            <hr class="separator-gold">
+                            <p class="course-desc">Start your styling journey from zero. Learn basic elements, cone control, simple borders, floral fillers, and traditional designs.</p>
+                            <div class="course-meta-details">
+                                <div><i class="fa-regular fa-clock"></i> <strong>Duration:</strong> 3 Weeks (Tue-Sun)</div>
+                                <div><i class="fa-regular fa-calendar-days"></i> <strong>Batches:</strong> 12:00 PM - 2:00 PM (Afternoon) | 3:00 PM - 5:00 PM (Evening)</div>
+                                <div><i class="fa-solid fa-certificate"></i> <strong>Certificate:</strong> Basic Mehndi Artist Certificate</div>
+                            </div>
+                            
+                            <details class="syllabus-accordion m-top-15">
+                                <summary class="syllabus-summary text-gold-gradient">
+                                    <span><i class="fa-solid fa-book-open"></i> View Full Course Syllabus</span>
+                                    <i class="fa-solid fa-chevron-down accordion-arrow"></i>
+                                </summary>
+                                <div class="syllabus-content m-top-10">
+                                    <div class="syllabus-column">
+                                        <h4 class="text-gold"><i class="fa-solid fa-seedling"></i> Basic Syllabus</h4>
+                                        <ul class="syllabus-list grid grid-2col gap-10 m-top-10" style="font-size: 0.85rem;">
+                                            <li><i class="fa-solid fa-circle-check text-gold"></i> Basic elements</li>
+                                            <li><i class="fa-solid fa-circle-check text-gold"></i> Thick & Thin Lines</li>
+                                            <li><i class="fa-solid fa-circle-check text-gold"></i> Shapes & Flowers</li>
+                                            <li><i class="fa-solid fa-circle-check text-gold"></i> Humps shapes, dots</li>
+                                            <li><i class="fa-solid fa-circle-check text-gold"></i> Types of filling</li>
+                                            <li><i class="fa-solid fa-circle-check text-gold"></i> Vine & Leaves</li>
+                                            <li><i class="fa-solid fa-circle-check text-gold"></i> Circle Chains</li>
+                                            <li><i class="fa-solid fa-circle-check text-gold"></i> Leave Patterns</li>
+                                            <li><i class="fa-solid fa-circle-check text-gold"></i> Floral Bunches</li>
+                                            <li><i class="fa-solid fa-circle-check text-gold"></i> Arabic Designs</li>
+                                        </ul>
+                                    </div>
+                                    <div class="material-provided bg-dark-muted m-top-15 p-15" style="border: 1px dashed var(--gold); border-radius: 4px; background-color: rgba(197, 160, 89, 0.05);">
+                                        <h4 class="text-gold" style="font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px;"><i class="fa-solid fa-gift"></i> Material Provided By Us:</h4>
+                                        <ul class="material-list grid grid-2col gap-10 m-top-10" style="font-size: 0.85rem;">
+                                            <li><i class="fa-solid fa-pen-nib text-gold"></i> Mehndi Cones</li>
+                                            <li><i class="fa-solid fa-folder-open text-gold"></i> Practice Files</li>
+                                            <li><i class="fa-solid fa-file-invoice text-gold"></i> Work Pages</li>
+                                            <li><i class="fa-solid fa-circle-check text-gold"></i> Included Materials</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </details>
+
+                            <button class="btn btn-gold w-100 m-top-20 academy-enroll-btn" data-course="Only Basic Mehndi Course">Enroll Now</button>
+                        </div>
+                    </div>
+
+                    <!-- Academy Course 2 -->
+                    <div class="course-card">
+                        <div class="course-badge">Professional Track</div>
+                        <div class="course-info">
+                            <span class="course-cat text-gold">Mehndi Artistry</span>
+                            <h3>Basic To Advance Mehndi Course</h3>
+                            <div class="price-tag text-gold-gradient" style="font-size: 2rem; font-weight: 700; margin: 15px 0;">₹7,000/-</div>
+                            <hr class="separator-gold">
+                            <p class="course-desc">Become a professional designer. Master advanced layouts, intricate bridal shading, portrait styling, architectural forms, and client consulting.</p>
+                            <div class="course-meta-details">
+                                <div><i class="fa-regular fa-clock"></i> <strong>Duration:</strong> 6 Weeks (Tue-Sun)</div>
+                                <div><i class="fa-regular fa-calendar-days"></i> <strong>Batches:</strong> 12:00 PM - 2:00 PM (Afternoon) | 3:00 PM - 5:00 PM (Evening)</div>
+                                <div><i class="fa-solid fa-certificate"></i> <strong>Certificate:</strong> Professional Diploma & Kit Included</div>
+                            </div>
+                            
+                            <details class="syllabus-accordion m-top-15">
+                                <summary class="syllabus-summary text-gold-gradient">
+                                    <span><i class="fa-solid fa-book-open"></i> View Full Course Syllabus</span>
+                                    <i class="fa-solid fa-chevron-down accordion-arrow"></i>
+                                </summary>
+                                <div class="syllabus-content m-top-10">
+                                    <div class="syllabus-columns grid grid-2col gap-15">
+                                        <div class="syllabus-column">
+                                            <h4 class="text-gold"><i class="fa-solid fa-seedling"></i> Basic Syllabus</h4>
+                                            <ul class="syllabus-list">
+                                                <li><i class="fa-solid fa-circle-check text-gold"></i> Basic elements</li>
+                                                <li><i class="fa-solid fa-circle-check text-gold"></i> Thick & Thin Lines</li>
+                                                <li><i class="fa-solid fa-circle-check text-gold"></i> Shapes & Flowers</li>
+                                                <li><i class="fa-solid fa-circle-check text-gold"></i> Humps shapes, dots</li>
+                                                <li><i class="fa-solid fa-circle-check text-gold"></i> Types of filling</li>
+                                                <li><i class="fa-solid fa-circle-check text-gold"></i> Vine & Leaves</li>
+                                                <li><i class="fa-solid fa-circle-check text-gold"></i> Circle Chains</li>
+                                                <li><i class="fa-solid fa-circle-check text-gold"></i> Leave Patterns</li>
+                                                <li><i class="fa-solid fa-circle-check text-gold"></i> Floral Bunches</li>
+                                                <li><i class="fa-solid fa-circle-check text-gold"></i> Arabic Designs</li>
+                                            </ul>
+                                        </div>
+                                        <div class="syllabus-column">
+                                            <h4 class="text-gold"><i class="fa-solid fa-wand-magic-sparkles"></i> Advance Syllabus</h4>
+                                            <ul class="syllabus-list">
+                                                <li><i class="fa-solid fa-star text-gold"></i> Types of Borders</li>
+                                                <li><i class="fa-solid fa-star text-gold"></i> Types of Intricate grids</li>
+                                                <li><i class="fa-solid fa-star text-gold"></i> Peacock theme</li>
+                                                <li><i class="fa-solid fa-star text-gold"></i> Cutwork Design</li>
+                                                <li><i class="fa-solid fa-star text-gold"></i> Basic Indian Designs</li>
+                                                <li><i class="fa-solid fa-star text-gold"></i> Different Types of Arabic Design</li>
+                                                <li><i class="fa-solid fa-star text-gold"></i> Floral vines</li>
+                                                <li><i class="fa-solid fa-star text-gold"></i> Flowers, Types of Mangoes</li>
+                                                <li><i class="fa-solid fa-star text-gold"></i> Types of Roses</li>
+                                                <li><i class="fa-solid fa-star text-gold"></i> Floral Flowers, Designs</li>
+                                                <li><i class="fa-solid fa-star text-gold"></i> Filling works</li>
+                                                <li><i class="fa-solid fa-star text-gold"></i> Finger Design</li>
+                                                <li><i class="fa-solid fa-star text-gold"></i> Golden Tikka Designs</li>
+                                                <li><i class="fa-solid fa-star text-gold"></i> Small Arbi designs</li>
+                                                <li><i class="fa-solid fa-star text-gold"></i> Heavy Bridal Borders</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="material-provided bg-dark-muted m-top-15 p-15" style="border: 1px dashed var(--gold); border-radius: 4px; background-color: rgba(197, 160, 89, 0.05);">
+                                        <h4 class="text-gold" style="font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px;"><i class="fa-solid fa-gift"></i> Material Provided By Us:</h4>
+                                        <ul class="material-list grid grid-2col gap-10 m-top-10" style="font-size: 0.85rem;">
+                                            <li><i class="fa-solid fa-pen-nib text-gold"></i> Mehndi Cones</li>
+                                            <li><i class="fa-solid fa-folder-open text-gold"></i> Practice Files</li>
+                                            <li><i class="fa-solid fa-file-invoice text-gold"></i> Work Pages</li>
+                                            <li><i class="fa-solid fa-circle-check text-gold"></i> Included Materials</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </details>
+
+                            <button class="btn btn-gold w-100 m-top-20 academy-enroll-btn" data-course="Basic To Advance Mehndi Course">Enroll Now</button>
+                        </div>
+                    </div>
+
+                    <!-- Academy Course 3 -->
+                    <div class="course-card">
+                        <div class="course-badge">Popular Gift</div>
+                        <div class="course-info">
+                            <span class="course-cat text-gold">Nail Couture</span>
+                            <h3>Basic To Advanced Nail Course</h3>
+                            <div class="price-tag text-gold-gradient" style="font-size: 2rem; font-weight: 700; margin: 15px 0;">
+                                <span style="font-size: 1rem; text-decoration: line-through; opacity: 0.6; color: var(--dark); margin-right: 10px;">₹20,000</span>
+                                ₹10,000/-
+                            </div>
+                            <hr class="separator-gold">
+                            <p class="course-desc">Comprehensive salon training. Master extensions, gel sculpting, marble art, and chrome techniques. Includes a free UV LED Lamp gift!</p>
+                            <div class="course-meta-details">
+                                <div><i class="fa-regular fa-clock"></i> <strong>Duration:</strong> 20 Days (Tue-Sun)</div>
+                                <div><i class="fa-regular fa-calendar-days"></i> <strong>Batches:</strong> 12:00 PM - 2:00 PM (Afternoon) | 3:00 PM - 5:00 PM (Evening)</div>
+                                <div><i class="fa-solid fa-gift"></i> <strong>Special Offer:</strong> Get UV LED Lamp Gift & Professional Certificate</div>
+                            </div>
+                            
+                            <details class="syllabus-accordion m-top-15">
+                                <summary class="syllabus-summary text-gold-gradient">
+                                    <span><i class="fa-solid fa-book-open"></i> View Full Course Syllabus</span>
+                                    <i class="fa-solid fa-chevron-down accordion-arrow"></i>
+                                </summary>
+                                <div class="syllabus-content m-top-10">
+                                    <div class="syllabus-columns grid grid-2col gap-15">
+                                        <div class="syllabus-column">
+                                            <h4 class="text-gold"><i class="fa-solid fa-hand"></i> Nail Tech Basics</h4>
+                                            <ul class="syllabus-list">
+                                                <li><i class="fa-solid fa-circle-check text-gold"></i> Nail Anatomy</li>
+                                                <li><i class="fa-solid fa-circle-check text-gold"></i> Product Knowledge</li>
+                                                <li><i class="fa-solid fa-circle-check text-gold"></i> Blossom Gel Nail Art</li>
+                                                <li><i class="fa-solid fa-circle-check text-gold"></i> Glitter Application</li>
+                                                <li><i class="fa-solid fa-circle-check text-gold"></i> Tools Knowledge</li>
+                                                <li><i class="fa-solid fa-circle-check text-gold"></i> Glitter Fall Nail Art</li>
+                                                <li><i class="fa-solid fa-circle-check text-gold"></i> Nail Shaping</li>
+                                                <li><i class="fa-solid fa-circle-check text-gold"></i> Sticker Nail Art</li>
+                                                <li><i class="fa-solid fa-circle-check text-gold"></i> Dry Manicure</li>
+                                                <li><i class="fa-solid fa-circle-check text-gold"></i> Rhinestone Nail Art</li>
+                                                <li><i class="fa-solid fa-circle-check text-gold"></i> Dry Pedicure</li>
+                                                <li><i class="fa-solid fa-circle-check text-gold"></i> French Nail Art</li>
+                                            </ul>
+                                        </div>
+                                        <div class="syllabus-column">
+                                            <h4 class="text-gold"><i class="fa-solid fa-paint-brush"></i> Advanced Art</h4>
+                                            <ul class="syllabus-list">
+                                                <li><i class="fa-solid fa-star text-gold"></i> Power Polish Application</li>
+                                                <li><i class="fa-solid fa-star text-gold"></i> Marble Nail Art</li>
+                                                <li><i class="fa-solid fa-star text-gold"></i> Temporary Extensions</li>
+                                                <li><i class="fa-solid fa-star text-gold"></i> Chrome Nail Art</li>
+                                                <li><i class="fa-solid fa-star text-gold"></i> Removal Of Power Polish</li>
+                                                <li><i class="fa-solid fa-star text-gold"></i> Animal Nail Art</li>
+                                                <li><i class="fa-solid fa-star text-gold"></i> Removal Of Temporary</li>
+                                                <li><i class="fa-solid fa-star text-gold"></i> Dragging Nail Art</li>
+                                                <li><i class="fa-solid fa-star text-gold"></i> Extensions</li>
+                                                <li><i class="fa-solid fa-star text-gold"></i> Sweater Nail Art</li>
+                                                <li><i class="fa-solid fa-star text-gold"></i> Sugar Dust Nail Art</li>
+                                                <li><i class="fa-solid fa-star text-gold"></i> Free Hand Nail Art (10+ Designs)</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="material-provided bg-dark-muted m-top-15 p-15" style="border: 1px dashed var(--gold); border-radius: 4px; background-color: rgba(197, 160, 89, 0.05);">
+                                        <h4 class="text-gold" style="font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px;"><i class="fa-solid fa-gift"></i> Material & Support:</h4>
+                                        <ul class="material-list grid grid-2col gap-10 m-top-10" style="font-size: 0.85rem;">
+                                            <li><i class="fa-solid fa-certificate text-gold"></i> Certificate Provided</li>
+                                            <li><i class="fa-solid fa-bottle-dropper text-gold"></i> Premium Products</li>
+                                            <li><i class="fa-solid fa-chalkboard-user text-gold"></i> Practical Training</li>
+                                            <li><i class="fa-solid fa-headset text-gold"></i> Lifetime Support</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </details>
+
+                            <button class="btn btn-gold w-100 m-top-20 academy-enroll-btn" data-course="Basic To Advanced Nail Course">Enroll Now</button>
+                        </div>
+                </div>
+
+                <!-- Academy Enrollment Form Section -->
+                <div class="academy-form-container bg-creamy-light m-top-60" id="academy-enrollment-section">
+                    <h3 class="text-center text-burgundy"><i class="fa-solid fa-user-graduate"></i> Academy Admission Inquiry</h3>
+                    <p class="text-center">Submit this form, and our academy counselor will get back to you with syllabus details and demo class invitations.</p>
+                    
+                    <form class="academy-inquiry-form m-top-30" id="academyForm">
+                        <div class="grid grid-2col">
+                            <div class="form-group">
+                                <label for="ac-name">Full Name *</label>
+                                <input type="text" id="ac-name" required placeholder="Enter your full name">
+                            </div>
+                            <div class="form-group">
+                                <label for="ac-email">Email Address *</label>
+                                <input type="email" id="ac-email" required placeholder="Enter your email">
+                            </div>
+                        </div>
+                        <div class="grid grid-2col">
+                            <div class="form-group">
+                                <label for="ac-phone">Phone Number (WhatsApp) *</label>
+                                <input type="tel" id="ac-phone" required placeholder="Enter your phone number">
+                            </div>
+                            <div class="form-group">
+                                <label for="ac-course">Select Course *</label>
+                                <select id="ac-course" required>
+                                    <option value="" disabled selected>Choose a Program</option>
+                                    <option value="Only Basic Mehndi Course">Only Basic Mehndi Course (₹3000)</option>
+                                    <option value="Basic To Advance Mehndi Course">Basic To Advance Mehndi Course (₹7000)</option>
+                                    <option value="Basic To Advanced Nail Course">Basic To Advanced Nail Course (₹10000)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="grid grid-2col">
+                            <div class="form-group">
+                                <label for="ac-batch">Preferred Batch Timing *</label>
+                                <select id="ac-batch" required>
+                                    <option value="" disabled selected>Choose Timing</option>
+                                    <option value="Afternoon Batch">Afternoon Batch (12:00 PM - 2:00 PM)</option>
+                                    <option value="Evening Batch">Evening Batch (3:00 PM - 5:00 PM)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="ac-payment-method">Payment Preference *</label>
+                                <select id="ac-payment-method" required>
+                                    <option value="Full Payment">Full Payment (5% Discount)</option>
+                                    <option value="Installment Plan">Installment Plan (Pay in parts)</option>
+                                    <option value="Offline Studio Payment">Offline at Studio</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="ac-message">Prior Experience or Questions (Optional)</label>
+                            <textarea id="ac-message" rows="4" placeholder="Tell us if you have done mehndi or nail work before..."></textarea>
+                        </div>
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-gold btn-large">Submit Admission Inquiry</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- GALLERY / PORTFOLIO PAGE -->
+        <section id="gallery" class="view-section">
+            <div class="page-header">
+                <h1>Portfolio Gallery</h1>
+                <p>View the beautiful creations of our specialists and the remarkable work of our students.</p>
+            </div>
+            
+            <div class="container section-padding">
+                <!-- Gallery Filter Navigation -->
+                <div class="gallery-filter text-center">
+                    <button class="filter-btn active" data-filter="all">All Designs</button>
+                    <button class="filter-btn" data-filter="bridal">Bridal Mehndi</button>
+                    <button class="filter-btn" data-filter="arabic">Arabic Mehndi</button>
+                    <button class="filter-btn" data-filter="nailart">Nail Art</button>
+                    <button class="filter-btn" data-filter="students">Student Work</button>
+                    <button class="filter-btn" data-filter="certification">Certification Day</button>
+                </div>
+
+                <!-- Gallery Grid -->
+                <div class="gallery-grid grid grid-4col m-top-40" id="portfolio-grid">
+                    <!-- Gallery Item: Certification 1 -->
+                    <div class="gallery-item" data-category="certification">
+                        <img src="assets/certification_day_1.png" alt="Jagruti Bhatate Academy Graduation">
+                        <div class="gallery-overlay">
+                            <h3>Jagruti Bhatate</h3>
+                            <span class="category-label">Certification Day</span>
+                            <span class="view-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                        </div>
+                    </div>
+                    <!-- Gallery Item: Certification 2 -->
+                    <div class="gallery-item" data-category="certification">
+                        <img src="assets/certification_day_2.jpg" alt="Shraddha Shinde Academy Graduation">
+                        <div class="gallery-overlay">
+                            <h3>Shraddha Shinde</h3>
+                            <span class="category-label">Certification Day</span>
+                            <span class="view-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                        </div>
+                    </div>
+                    <!-- Gallery Item: Certification 3 -->
+                    <div class="gallery-item" data-category="certification">
+                        <img src="assets/certification_day_3.png" alt="Kaveri Kumbhar Academy Graduation">
+                        <div class="gallery-overlay">
+                            <h3>Kaveri Kumbhar</h3>
+                            <span class="category-label">Certification Day</span>
+                            <span class="view-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                        </div>
+                    </div>
+                    <!-- Gallery Item 1 -->
+                    <div class="gallery-item" data-category="bridal">
+                        <img src="assets/mehndi_bridal.jpg" alt="Intricate Royal Bridal Mehndi">
+                        <div class="gallery-overlay">
+                            <h3>Royal Bridal Mehndi</h3>
+                            <span class="category-label">Bridal Mehndi</span>
+                            <span class="view-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                        </div>
+                    </div>
+                    <!-- Gallery Item 2 -->
+                    <div class="gallery-item" data-category="arabic">
+                        <img src="assets/mehndi_arabic.jpg" alt="Floral Arabic Vines">
+                        <div class="gallery-overlay">
+                            <h3>Floral Arabic Vines</h3>
+                            <span class="category-label">Arabic Mehndi</span>
+                            <span class="view-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                        </div>
+                    </div>
+                    <!-- Gallery Item 3 -->
+                    <div class="gallery-item" data-category="nailart">
+                        <img src="assets/nail_art_master_3.png" alt="Luxe Gold Acrylic Extensions">
+                        <div class="gallery-overlay">
+                            <h3>Luxe Gold Extensions</h3>
+                            <span class="category-label">Nail Art</span>
+                            <span class="view-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                        </div>
+                    </div>
+
+                    <!-- Gallery Item 5 -->
+                    <div class="gallery-item" data-category="nailart">
+                        <img src="assets/nail_art_chrome.jpg" alt="Holographic Mirror Chrome Polish">
+                        <div class="gallery-overlay">
+                            <h3>Mirror Chrome Gel</h3>
+                            <span class="category-label">Nail Art</span>
+                            <span class="view-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                        </div>
+                    </div>
+                    <!-- Gallery Item 6 -->
+                    <div class="gallery-item" data-category="bridal">
+                        <img src="assets/hero_bg.jpg" alt="Grand Bridal Ceremony Mehndi">
+                        <div class="gallery-overlay">
+                            <h3>Grand Bridal Mehndi</h3>
+                            <span class="category-label">Bridal Mehndi</span>
+                            <span class="view-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                        </div>
+                    </div>
+                    <!-- Gallery Item 7 -->
+                    <div class="gallery-item" data-category="nailart">
+                        <img src="assets/nail_art_master_1.png" alt="Royal Gold & Blossom Overlay">
+                        <div class="gallery-overlay">
+                            <h3>Royal Gold & Blossom</h3>
+                            <span class="category-label">Nail Art</span>
+                            <span class="view-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                        </div>
+                    </div>
+                    <!-- Gallery Item 8 -->
+                    <div class="gallery-item" data-category="nailart">
+                        <img src="assets/nail_art_master_2.png" alt="Crimson Gold French Tips">
+                        <div class="gallery-overlay">
+                            <h3>Crimson Gold Tips</h3>
+                            <span class="category-label">Nail Art</span>
+                            <span class="view-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                        </div>
+                    </div>
+                    <!-- Gallery Item 9 -->
+                    <div class="gallery-item" data-category="nailart">
+                        <img src="assets/nail_art_master_3.png" alt="Luxury 3D Floral Extensions">
+                        <div class="gallery-overlay">
+                            <h3>Luxury 3D Floral</h3>
+                            <span class="category-label">Nail Art</span>
+                            <span class="view-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                        </div>
+                    </div>
+                    <!-- Gallery Item 10 -->
+                    <div class="gallery-item" data-category="nailart">
+                        <img src="assets/nail_art_master_4.png" alt="Summer Gold Ombre">
+                        <div class="gallery-overlay">
+                            <h3>Summer Gold Ombre</h3>
+                            <span class="category-label">Nail Art</span>
+                            <span class="view-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                        </div>
+                    </div>
+                    <!-- Gallery Item 11 -->
+                    <div class="gallery-item" data-category="students">
+                        <img src="assets/professional_courses_student_work.png" alt="Student Display Extension Set">
+                        <div class="gallery-overlay">
+                            <h3>Display Extension Artistry</h3>
+                            <span class="category-label">Student Work</span>
+                            <span class="view-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonials Section -->
+                <div class="testimonials-section m-top-80">
+                    <span class="section-subtitle text-center d-block">Client Love</span>
+                    <h2 class="section-title text-center">Reviews from Clients & Students</h2>
+                    <div class="grid grid-3col m-top-40">
+                        <div class="testimonial-card">
+                            <div class="rating text-gold">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="review-text">"Vrunda created the most stunning bridal mehndi design for my wedding. The color was a rich deep maroon that lasted for almost two weeks. Everyone kept asking who my artist was!"</p>
+                            <div class="reviewer-info">
+                                <div>
+                                    <span class="reviewer-name">Riya Sharma</span>
+                                    <span class="reviewer-status">Happy Bride</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="rating text-gold">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="review-text">"Enrolling in the Certified Master Nail Course was the best decision of my life. Vrunda and the staff are incredibly patient. The practical classes gave me the confidence to open my own nail bar!"</p>
+                            <div class="reviewer-info">
+                                <div>
+                                    <span class="reviewer-name">Prerna Patil</span>
+                                    <span class="reviewer-status">Academy Alumni</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="rating text-gold">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="review-text">"Absolutely love their gel extensions. They are super durable and the chrome nail art work is master level. The staff is polite, professional and the luxury environment is very relaxing."</p>
+                            <div class="reviewer-info">
+                                <div>
+                                    <span class="reviewer-name">Anjali Deshmukh</span>
+                                    <span class="reviewer-status">Regular Client</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- BOOKING / APPOINTMENT PAGE -->
+        <section id="booking" class="view-section">
+            <div class="page-header">
+                <h1>Book Your Appointment</h1>
+                <p>Reserve your custom studio styling session online. Quick, safe and secure confirmation.</p>
+            </div>
+            
+            <div class="container section-padding">
+                <div class="grid grid-2col gap-50 items-start">
+                    <div class="booking-intro">
+                        <span class="section-subtitle">Reserve a Spot</span>
+                        <h2 class="section-title">Schedule Your Session</h2>
+                        <p class="lead-text">Fill in the booking form to secure your slot.</p>
+                        
+                        <div class="booking-policies m-top-30">
+                            <h3>Booking Policies:</h3>
+                            <ul>
+                                <li><i class="fa-solid fa-check text-gold"></i> Free cancellations up to 48 hours prior.</li>
+                                <li><i class="fa-solid fa-check text-gold"></i> Bridal consultations are best booked 2 months in advance.</li>
+                                <li><i class="fa-solid fa-check text-gold"></i> We use only certified organic mehndi, absolutely safe for all skin types.</li>
+                            </ul>
+                        </div>
+
+                        <div class="booking-assistance m-top-30">
+                            <h3>Need Assistance?</h3>
+                            <p>Call or text us directly for group bookings, packages or customized party arrangements:</p>
+                            <p>Need instant checkout assistance? <a href="tel:+919321832259" class="assistance-link"><i class="fa-solid fa-phone"></i> Call +91 93218 32259</a></p>
+                        </div>
+                    </div>
+
+                    <div class="booking-form-wrapper bg-creamy-light">
+                        <h3 class="text-center text-burgundy"><i class="fa-regular fa-calendar-check"></i> Session Registration</h3>
+                        
+                        <form id="appointmentForm" class="m-top-20">
+                            <div class="form-group">
+                                <label for="bk-name">Name *</label>
+                                <input type="text" id="bk-name" required placeholder="Enter your name">
+                            </div>
+                            <div class="form-group">
+                                <label for="bk-phone">WhatsApp Number *</label>
+                                <input type="tel" id="bk-phone" required placeholder="Enter phone number">
+                            </div>
+                            <div class="grid grid-2col">
+                                <div class="form-group">
+                                    <label for="bk-service-type">Service Category *</label>
+                                    <select id="bk-service-type" required>
+                                        <option value="" disabled selected>Select Category</option>
+                                        <option value="Mehndi">Mehndi Artistry</option>
+                                        <option value="Nails">Nail Couture</option>
+                                        <option value="Combo">Mehndi & Nails Combo</option>
+                                        <option value="Academy">Academy Courses</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="bk-service">Select Package *</label>
+                                    <select id="bk-service" required>
+                                        <option value="" disabled selected>Choose Package</option>
+                                        <!-- Options populated dynamically by JS based on category -->
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="grid grid-2col">
+                                <div class="form-group">
+                                    <label for="bk-date">Date *</label>
+                                    <input type="date" id="bk-date" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="bk-time">Time Slot *</label>
+                                    <select id="bk-time" required>
+                                        <option value="" disabled selected>Select Slot</option>
+                                        <option value="10:00 AM">10:00 AM</option>
+                                        <option value="12:00 PM">12:00 PM</option>
+                                        <option value="02:00 PM">02:00 PM</option>
+                                        <option value="04:00 PM">04:00 PM</option>
+                                        <option value="06:00 PM">06:00 PM</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="bk-notes">Specific Requests or Design Theme</label>
+                                <textarea id="bk-notes" rows="3" placeholder="Tell us if you want portrait designs, specific colors, extension length, etc."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-gold w-100">Confirm Booking</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- CONTACT PAGE -->
+        <section id="contact" class="view-section">
+            <div class="page-header">
+                <h1>Contact Us</h1>
+                <p>Visit our luxury boutique studio or reach out for customized bookings and inquiries.</p>
+            </div>
+            
+            <div class="container section-padding">
+                <div class="grid grid-2col gap-50 items-start">
+                    <div class="contact-info-panel">
+                        <span class="section-subtitle">Get in Touch</span>
+                        <h2 class="section-title">We'd Love to Hear From You</h2>
+                        <p class="lead-text">Drop by our studio for a direct consultation or connect with us on social media for regular updates.</p>
+                        
+                        <div class="contact-details-list m-top-30">
+                            <div class="contact-item-detail">
+                                <span class="contact-icon"><i class="fa-solid fa-map-location-dot"></i></span>
+                                <div>
+                                    <h3>Studio Address</h3>
+                                    <p>105, 1st floor Jamuna Darshan Building, opp Guardian School, near CNG pump, Deselapada, Dombivali East</p>
+                                </div>
+                            </div>
+                            <div class="contact-item-detail">
+                                <span class="contact-icon"><i class="fa-solid fa-phone-volume"></i></span>
+                                <div>
+                                    <h3>Contact / Booking Desk</h3>
+                                    <p>+91 93218 32259 (Direct Call & WhatsApp)</p>
+                                </div>
+                            </div>
+                            <div class="contact-item-detail">
+                                <span class="contact-icon"><i class="fa-solid fa-envelope-open-text"></i></span>
+                                <div>
+                                    <h3>General / Academy Email</h3>
+                                    <p>info@vrundalohar.com | academy@vrundalohar.com</p>
+                                </div>
+                            </div>
+                            <div class="contact-item-detail">
+                                <span class="contact-icon"><i class="fa-solid fa-clock"></i></span>
+                                <div>
+                                    <h3>Business Hours</h3>
+                                    <p>Tuesday - Sunday: 10:00 AM - 8:00 PM (Monday Closed)</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-links-container m-top-40">
+                            <h3>Follow Our Instagram for Live Updates:</h3>
+                            <div class="social-icons">
+                                <a href="https://www.instagram.com/mk_nails_house_studio" target="_blank" class="social-icon instagram"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="https://facebook.com" target="_blank" class="social-icon facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                                <a href="https://youtube.com" target="_blank" class="social-icon youtube"><i class="fa-brands fa-youtube"></i></a>
+                                <a href="https://pinterest.com" target="_blank" class="social-icon pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="map-container bg-creamy-light" style="padding: 20px; border-radius: 4px; border: var(--border-gold-double);">
+                        <h3>Our Studio Location Map</h3>
+                        <div class="map-wrapper m-top-15" style="position: relative; overflow: hidden; padding-bottom: 250px; height: 0; border: 1px solid var(--gold);">
+                            <iframe src="https://maps.google.com/maps?q=19.194584,73.086407&t=&z=16&ie=UTF8&iwloc=&output=embed" 
+                                    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none;" 
+                                    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                        <p class="map-desc m-top-15" style="font-size: 0.85rem; color: var(--gray-dark);"><i class="fa-solid fa-location-dot text-gold"></i> Deselapada, Dombivali East, Maharashtra</p>
+                        <a href="https://www.google.com/maps/dir/?api=1&destination=19.194584,73.086407" target="_blank" class="btn btn-gold btn-small m-top-15" style="display: inline-block; width: auto;"><i class="fa-solid fa-directions"></i> Get Directions</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- STAFF & ACADEMY PORTAL (SECURE ACCESS) -->
+        <section id="portal" class="view-section">
+            <div class="page-header">
+                <h1>Member Portal</h1>
+                <p>Secure login area for Admin, Academy Instructors, Artists, and Students.</p>
+            </div>
+            
+            <div class="container section-padding">
+                <!-- Login View (Shown when not authenticated) -->
+                <div class="portal-login-card bg-creamy-light" id="portal-login-view">
+                    <div class="text-center">
+                        <i class="fa-solid fa-shield-halved login-shield text-gold"></i>
+                        <h2>Portal Authentication</h2>
+                        <p>Access your schedules, dashboards, attendance and task trackers.</p>
+                    </div>
+
+
+
+                    <form id="portalLoginForm" class="m-top-30">
+                        <div class="form-group" style="text-align: center;">
+                            <label for="login-email" style="font-weight: 600; font-size: 1.05rem; display: block; margin-bottom: 12px; color: var(--burgundy-dark);">Enter Your Passcode</label>
+                            <input type="password" id="login-email" required placeholder="••••" style="text-align: center; font-size: 1.6rem; letter-spacing: 6px; padding: 12px 15px; border-radius: 8px; border: 2px solid var(--gold-light); font-weight: 700; max-width: 280px; margin: 0 auto; display: block;">
+                        </div>
+                        <button type="submit" class="btn btn-gold w-100 m-top-25" style="border-radius: 8px; padding: 12px;">Access Portal</button>
+                    </form>
+                    <div id="login-error-msg" class="error-msg m-top-20 text-center hide">Invalid passcode. Please try again.</div>
+                </div>
+
+                <!-- Dashboard Area (Injected via JS after authentication) -->
+                <div class="dashboard-wrapper hide" id="portal-dashboard-view">
+                    <div class="dashboard-header bg-burgundy text-cream">
+                        <div class="dashboard-user-profile">
+                            <i class="fa-regular fa-circle-user profile-avatar text-gold"></i>
+                            <div>
+                                <h3 id="dash-user-name">Loading Profile...</h3>
+                                <span class="badge-role" id="dash-user-role">Role</span>
+                            </div>
+                        </div>
+                        <div class="dashboard-actions">
+                            <button class="btn btn-outline btn-small" id="portalLogoutBtn"><i class="fa-solid fa-right-from-bracket"></i> Logout</button>
+                        </div>
+                    </div>
+                    
+                    <div class="dashboard-body m-top-30" id="dashboard-content-area">
+                        <!-- Content loaded dynamically based on role (Admin / Staff / Student) -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER Section -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <a href="#home" class="footer-logo">
+                    <span class="logo-title">Vrunda Lohar</span>
+                    <span class="logo-subtitle">STUDIO & ACADEMY</span>
+                </a>
+                <p class="m-top-20">Luxury, aesthetics, and certified vocational excellence. We bring standards to the traditional mehndi disciplines and master nail art designs to clients and train future pioneers in India.</p>
+                <div class="footer-contact-info m-top-20">
+                    <p><i class="fa-solid fa-phone text-gold"></i> +91 93218 32259</p>
+                    <p><i class="fa-solid fa-envelope text-gold"></i> info@vrundalohar.com</p>
+                </div>
+            </div>
+            
+            <div class="footer-col links-col">
+                <h3>Quick Navigation</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Vrunda</a></li>
+                    <li><a href="#services">Studio Services</a></li>
+                    <li><a href="#academy">Academy & Courses</a></li>
+                    <li><a href="#gallery">Portfolio Gallery</a></li>
+                    <li><a href="#contact">Contact Details</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col insta-col">
+                <h3>Instagram Feed</h3>
+                <p>Join our 50K+ community on Instagram.</p>
+                <div class="insta-feed-grid m-top-20">
+                    <a href="https://www.instagram.com/mk_nails_house_studio" target="_blank" class="insta-thumbnail"><img src="assets/mehndi_bridal.jpg" alt="Insta 1"></a>
+                    <a href="https://www.instagram.com/mk_nails_house_studio" target="_blank" class="insta-thumbnail"><img src="assets/mehndi_arabic.jpg" alt="Insta 2"></a>
+                    <a href="https://www.instagram.com/mk_nails_house_studio" target="_blank" class="insta-thumbnail"><img src="assets/nail_art_extensions.jpg" alt="Insta 3"></a>
+                    <a href="https://www.instagram.com/mk_nails_house_studio" target="_blank" class="insta-thumbnail"><img src="assets/nail_art_chrome.jpg" alt="Insta 4"></a>
+                    <a href="https://www.instagram.com/mk_nails_house_studio" target="_blank" class="insta-thumbnail"><img src="assets/certification_day_1.png" alt="Insta 5"></a>
+                    <a href="https://www.instagram.com/mk_nails_house_studio" target="_blank" class="insta-thumbnail"><img src="assets/certification_day_2.jpg" alt="Insta 6"></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container text-center">
+                <p>&copy; 2026 Vrunda Lohar Studio & Academy. All Rights Reserved. | Crafted with <i class="fa-solid fa-heart text-gold"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Support Button -->
+    <a href="https://wa.me/919321832259" class="whatsapp-float-btn" target="_blank" aria-label="Chat with us on WhatsApp" id="whatsappFloat">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span class="whatsapp-badge">Chat Live</span>
+    </a>
+
+    <!-- CUSTOM MOCK PAYMENT MODAL -->
+    <div class="modal-overlay hide" id="paymentModal">
+        <div class="payment-modal-card">
+            <button class="close-modal-btn" id="closePaymentModal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="payment-modal-header text-center">
+                <i class="fa-solid fa-shield-halved checkout-shield text-gold"></i>
+                <h2>Secure Checkout Portal</h2>
+                <p id="payment-item-name">Course Enrollment Deposit</p>
+            </div>
+            
+            <div class="payment-modal-body">
+                <div class="amount-badge text-center">
+                    <span>Total Payable Amount</span>
+                    <h1 id="payment-item-price">₹500</h1>
+                </div>
+
+                <div class="payment-methods-selector m-top-20">
+                    <button class="pay-method-btn active" data-method="card"><i class="fa-solid fa-credit-card"></i> Card</button>
+                    <button class="pay-method-btn" data-method="upi"><i class="fa-solid fa-mobile-screen-button"></i> UPI</button>
+                    <button class="pay-method-btn" data-method="netbanking"><i class="fa-solid fa-building-columns"></i> Net Banking</button>
+                </div>
+
+                <!-- Card Details Form -->
+                <form id="mockPaymentForm" class="m-top-20">
+                    <div class="method-fields" id="card-fields">
+                        <div class="form-group">
+                            <label>Cardholder Name</label>
+                            <input type="text" placeholder="Vrunda Lohar" required id="card-holder">
+                        </div>
+                        <div class="form-group">
+                            <label>Card Number</label>
+                            <input type="text" placeholder="4111 2222 3333 4444" required maxlength="19" id="card-number">
+                        </div>
+                        <div class="grid grid-2col">
+                            <div class="form-group">
+                                <label>Expiry Date</label>
+                                <input type="text" placeholder="MM/YY" required maxlength="5" id="card-expiry">
+                            </div>
+                            <div class="form-group">
+                                <label>CVV</label>
+                                <input type="password" placeholder="123" required maxlength="3" id="card-cvv">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="method-fields hide" id="upi-fields">
+                        <div class="form-group">
+                            <label>UPI ID (e.g., username@upi)</label>
+                            <input type="text" placeholder="vrunda@paytm" id="upi-id">
+                        </div>
+                    </div>
+
+                    <div class="method-fields hide" id="netbanking-fields">
+                        <div class="form-group">
+                            <label>Select Bank</label>
+                            <select id="bank-selector">
+                                <option value="HDFC">HDFC Bank</option>
+                                <option value="ICICI">ICICI Bank</option>
+                                <option value="SBI">State Bank of India</option>
+                                <option value="AXIS">Axis Bank</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-gold w-100 m-top-30" id="confirm-payment-btn"><i class="fa-solid fa-lock"></i> Authorize Secure Payment</button>
+                </form>
+            </div>
+            
+            <div class="payment-modal-footer text-center">
+                <p><i class="fa-solid fa-lock text-gold"></i> PCI-DSS Compliant 256-bit Encrypted Server Channel</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- LIGHTBOX MODAL FOR GALLERY -->
+    <div class="modal-overlay hide" id="lightboxModal">
+        <div class="lightbox-content">
+            <button class="close-modal-btn" id="closeLightboxModal"><i class="fa-solid fa-xmark"></i></button>
+            <img src="" alt="Zoomed view" class="lightbox-img" id="lightbox-img">
+            <div class="lightbox-caption" id="lightbox-caption">Caption text</div>
+        </div>
+    </div>
+
+    <script src="app.js?v=2.9.0"></script>
+    <!-- Cache bust: 2026-07-10T16:15:00 -->
+</body>
+</html>
